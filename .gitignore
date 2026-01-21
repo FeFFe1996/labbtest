@@ -1,0 +1,5 @@
+# Default ignored files
+*.jar
+out/
+target/*
+!target/*.html
